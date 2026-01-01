@@ -24,6 +24,17 @@ const int MOD = 1e9+7;
 ios::sync_with_stdio(false);
 cin.tie(nullptr);
 
+struct Node{
+    ll value;
+    Node *left;
+    Node *right;
+    Node(int v){
+        value = v;
+        left = nullptr;
+        right = nullptr;
+    }
+};
+
 // Función principal
 int main() {
     int t = 1;  
